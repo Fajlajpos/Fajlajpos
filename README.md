@@ -7,7 +7,7 @@
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </p>
 
-## 🛠️ Languages & Tools
+### 🛠️ Languages & Tools
 
 ## 💻 Programming Languages
 - 🟨 **JavaScript**
@@ -25,6 +25,6 @@
 - 🍃 **Tailwind CSS**
 - 📐 **Figma**
 
-### 🔗 Connect with Me
+###🔗 Connect with Me
 - 📧 **Email:** filipmayer7@gmail.com
 - 💼 **LinkedIn:** [Váš LinkedIn profil](https://linkedin.com)
